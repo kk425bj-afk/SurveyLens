@@ -27,6 +27,8 @@ SurveyLens is a data exploration project based on the Stack Overflow Developer S
 - GroupBy Analysis
 - Job satisfaction by education level
 - Top 10 countries visualization
+- Crosstab analysis of Education Level vs Employment Status
+- Heatmap visualization of Education Level vs Employment Status
 - Key insights
 
 ## How to Run
