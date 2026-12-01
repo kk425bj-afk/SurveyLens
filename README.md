@@ -42,3 +42,15 @@ SurveyLens is a data exploration project based on the Stack Overflow Developer S
 
 Week 1 – Dataset Exploration and Exploratory Data Analysis: Completed.
 
+Week 2 - Data Cleaning & Feature Engineering — Completed
+
+- Standardized inconsistent country categories.
+- Handled missing values using appropriate strategies.
+- Created experience-level categories using "pd.cut()":
+  - Junior (1–5 years)
+  - Mid-level (6–10 years)
+  - Senior (more than 10 years)
+- Applied One-Hot Encoding using "pd.get_dummies()" to Employment, EdLevel, and ExperienceLevel.
+- Repeated group comparisons using cleaned data.
+- Saved the cleaned dataset as "data/survey_clean.csv".
+- Added a Country category validation test — Passed.
